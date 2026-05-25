@@ -1,0 +1,6 @@
+Place your images here:
+- snake.png (e.g., 32x32 green square or snake sprite)
+- apple.png (e.g., 32x32 red apple)
+- background.png (e.g., 800x600 background image)
+
+For testing, you can create simple colored squares using any image editor.
