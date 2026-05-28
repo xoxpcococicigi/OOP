@@ -1,0 +1,3 @@
+#!/bin/sh
+# Gradle wrapper stub for local development
+exec java -jar "$(dirname "$0")/gradle/wrapper/gradle-wrapper.jar" "$@"
